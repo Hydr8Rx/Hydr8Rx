@@ -181,12 +181,9 @@
         <div class="eyebrow">Functional hydration, personalized</div>
         <h1>Water is boring.<br>Your <em>hydration</em><br>shouldn't be.</h1>
         <p class="lede">Hydr8Rx writes you a daily hydration prescription — a personalized rotation of functional water recipes built around your goals, your day, and your taste. Real ingredients. No fluff. No false promises.</p>
-        <form class="signup" id="form1" onsubmit="return handleSignup(event,'success1')">
-          <input type="email" placeholder="your@email.com" required aria-label="Email address">
-          <button type="submit">Get early access</button>
-        </form>
-        <div class="form-note">Join the waitlist. First 500 get founding-member pricing for life.</div>
-        <div class="form-success" id="success1">You're on the list. We'll be in touch soon. ✦</div>
+        <div style="max-width:440px;margin-bottom:16px">
+          <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScb0tIGz4l0r738yr6e8gw6wbplCmiqotx3mWSNe6MrLwvNsw/viewform?embedded=true" width="100%" height="320" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+        </div>
       </div>
 
       <div class="glass-card">
@@ -270,12 +267,9 @@
   <div class="wrap">
     <h2>Be first in line.</h2>
     <p>We're building Hydr8Rx now. Join the waitlist and help shape it.</p>
-    <form class="signup" id="form2" onsubmit="return handleSignup(event,'success2')">
-      <input type="email" placeholder="your@email.com" required aria-label="Email address">
-      <button type="submit">Join the waitlist</button>
-    </form>
-    <div class="form-note">First 500 get founding-member pricing for life. No spam, ever.</div>
-    <div class="form-success" id="success2">You're on the list. We'll be in touch soon. ✦</div>
+    <div style="max-width:440px;margin:0 auto 16px">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScb0tIGz4l0r738yr6e8gw6wbplCmiqotx3mWSNe6MrLwvNsw/viewform?embedded=true" width="100%" height="320" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+    </div>
   </div>
 </section>
 
@@ -288,26 +282,8 @@
 </footer>
 
 <script>
-  // Collected emails held in memory for this session.
-  // TO GO LIVE: wire this to your email service (Mailchimp, ConvertKit,
-  // Firebase, or a Google Form) — replace the body of handleSignup.
-  const collectedEmails = [];
-
-  function handleSignup(e, successId){
-    e.preventDefault();
-    const input = e.target.querySelector('input');
-    const email = input.value.trim();
-    if(!email) return false;
-
-    collectedEmails.push(email);
-    console.log('Captured email:', email, '| Total:', collectedEmails.length);
-
-    e.target.style.display = 'none';
-    const success = document.getElementById(successId);
-    success.classList.add('show');
-
-    return false;
-  }
+  // Email form now uses Google Form embed
+  // Responses are automatically captured in your Google Form
 </script>
 
 </body>
